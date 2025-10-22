@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PreguntasActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Pregunta 1 -->
+        <TextView
+            android:id="@+id/p1_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg1"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p1_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p1_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p1r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p1_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p1r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p1_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p1r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p1_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p1r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 2 -->
+        <TextView
+            android:id="@+id/p2_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg2"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p2_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p2_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p2r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p2_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p2r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p2_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p2r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p2_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p2r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 3 -->
+        <TextView
+            android:id="@+id/p3_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg3"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p3_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p3_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p3r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p3_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p3r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p3_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p3r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p3_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p3r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 4 -->
+        <TextView
+            android:id="@+id/p4_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg4"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p4_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p4_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p4r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p4_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p4r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p4_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p4r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p4_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p4r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 5 -->
+        <TextView
+            android:id="@+id/p5_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg5"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p5_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p5_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p5r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p5_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p5r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p5_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p5r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p5_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p5r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <RadioButton
+                android:id="@+id/p6_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/p6r2"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <!-- Pregunta 6 -->
+        <TextView
+            android:id="@+id/p6_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg6"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p6_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p6_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p6r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p6_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p6r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p6_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p6r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 7 -->
+        <TextView
+            android:id="@+id/p7_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg7"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p7_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p7_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p7r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p7_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p7r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p7_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p7r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p7_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p7r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 8 -->
+        <TextView
+            android:id="@+id/p8_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p8_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p8_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p8r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p8_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p8r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p8_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p8r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p8_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p8r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+        <!-- Pregunta 9 -->
+        <TextView
+            android:id="@+id/p9_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg9"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p9_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p9_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p9r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p9_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p9r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p9_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p9r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p9_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p9r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 10 -->
+        <TextView
+            android:id="@+id/p10_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg10"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p10_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p10_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p10r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p10_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p10r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p10_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p10r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p10_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p10r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 11 -->
+        <TextView
+            android:id="@+id/p11_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg11"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p11_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p11_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p11r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p11_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p11r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p11_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p11r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p11_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p11r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 12 -->
+        <TextView
+            android:id="@+id/p12_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg12"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p12_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p12_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p12r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p12_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p12r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p12_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p12r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p12_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p12r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 13 -->
+        <TextView
+            android:id="@+id/p13_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg13"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p13_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p13_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p13r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p13_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p13r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p13_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p13r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p13_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p13r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 14 -->
+        <TextView
+            android:id="@+id/p14_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg14"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p14_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p14_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p14r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p14_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p14r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p14_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p14r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p14_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p14r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 15 -->
+        <TextView
+            android:id="@+id/p15_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg15"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p15_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p15_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p15r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p15_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p15r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p15_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p15r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p15_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p15r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 16 -->
+        <TextView
+            android:id="@+id/p16_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg16"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p16_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p16_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p16r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p16_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p16r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p16_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p16r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p16_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p16r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+        <!-- Pregunta 17 -->
+        <TextView
+            android:id="@+id/p17_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg17"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p17_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p17_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p17r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p17_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p17r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p17_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p17r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p17_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p17r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 18 -->
+        <TextView
+            android:id="@+id/p18_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg18"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p18_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p18_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p18r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p18_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p18r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p18_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p18r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p18_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p18r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 19 -->
+        <TextView
+            android:id="@+id/p19_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg19"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p19_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p19_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p19r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p19_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p19r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p19_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p19r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p19_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p19r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+
+        <!-- Pregunta 20 -->
+        <TextView
+            android:id="@+id/p20_questionTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/preg20"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/p20_radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p20_radioButton1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p20r1"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:tag="correct"/>
+
+            <RadioButton
+                android:id="@+id/p20_radioButton2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p20r2"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p20_radioButton3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p20r3"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/p20_radioButton4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/p20r4"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+        </RadioGroup>
+        <Button
+            android:id="@+id/btn_finalizar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Finalizar Encuesta" />
+    </LinearLayout>
+</ScrollView>

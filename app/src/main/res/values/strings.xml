@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_HCA_P2P1</string>
+    <string name="Titulo1">Cuestionario de Septimo Semestre</string>
+    <string name="img1descrip">Imagen de Bienvenida</string>
+    <string name="img2descrip">Saw</string>
+    <string name="Titulo2">Que Comienze el Juego</string>
+    <string name="btn2">Comenzar Juego</string>
+
+    <string name="preg1">¿Qué es un registro de memoria?</string>
+    <string name="p1r1">Un dispositivo para almacenar datos temporalmente.</string>
+    <string name="p1r2">Una celda binaria.</string>
+    <string name="p1r3">Una localidad de memoria.</string>
+    <string name="p1r4">Un tipo de memoria no volátil.</string>
+
+    <string name="preg2">¿Qué diferencia a la lógica combinacional de la lógica secuencial?</string>
+    <string name="p2r1">La lógica secuencial usa elementos de memoria.</string>
+    <string name="p2r2">La lógica combinacional usa compuertas AND y OR.</string>
+    <string name="p2r3">La lógica secuencial es más rápida.</string>
+    <string name="p2r4">La lógica combinacional no tiene salidas.</string>
+
+    <string name="preg3">¿Qué es un flip-flop?</string>
+    <string name="p3r1">Un elemento de memoria biestable.</string>
+    <string name="p3r2">Una compuerta lógica.</string>
+    <string name="p3r3">Un contador.</string>
+    <string name="p3r4">Un multiplexor.</string>
+
+    <string name="preg4">¿Qué es un byte?</string>
+    <string name="p4r1">Un grupo de 8 bits.</string>
+    <string name="p4r2">Un grupo de 4 bits.</string>
+    <string name="p4r3">Una palabra.</string>
+    <string name="p4r4">Una palabra doble.</string>
+
+    <string name="preg5">¿Qué significa EEPROM?</string>
+    <string name="p5r1">Memoria de solo lectura programable borrable eléctricamente.</string>
+    <string name="p5r2">Memoria de acceso aleatorio.</string>
+    <string name="p5r3">Memoria de solo lectura.</string>
+    <string name="p5r4">Memoria caché.</string>
+
+    <string name="preg6">¿Qué función tiene el pin OE en una memoria EEPROM?</string>
+    <string name="p6r1">Habilita la salida de datos.</string>
+    <string name="p6r2">Habilita la escritura de datos.</string>
+    <string name="p6r3">Selecciona la dirección de memoria.</string>
+    <string name="p6r4">Conexión a tierra.</string>
+
+    <string name="preg7">¿Qué es un desplazamiento lógico?</string>
+    <string name="p7r1">Mover bits insertando ceros.</string>
+    <string name="p7r2">Mover bits rotando los extremos.</string>
+    <string name="p7r3">Operación aritmética.</string>
+    <string name="p7r4">Intercambiar bits.</string>
+
+    <string name="preg8">¿Qué hace la ALU 74LS181?</string>
+    <string name="p8r1">Realiza operaciones aritméticas y lógicas.</string>
+    <string name="p8r2">Almacena datos.</string>
+    <string name="p8r3">Controla la memoria.</string>
+    <string name="p8r4">Convierte señales analógicas a digitales.</string>
+
+    <string name="preg9">¿Qué es un contador síncrono?</string>
+    <string name="p9r1">Un contador donde todos los flip-flops cambian de estado simultáneamente.</string>
+    <string name="p9r2">Un contador donde los flip-flops cambian de estado uno tras otro.</string>
+    <string name="p9r3">Un registro de desplazamiento.</string>
+    <string name="p9r4">Un tipo de memoria.</string>
+
+    <string name="preg10">¿Qué es un multiplexor?</string>
+    <string name="p10r1">Un circuito que selecciona una de varias entradas para dirigirla a una única salida.</string>
+    <string name="p10r2">Un circuito que divide una señal en varias salidas.</string>
+    <string name="p10r3">Un amplificador.</string>
+    <string name="p10r4">Un filtro.</string>
+
+
+    <string name="preg11">¿Cuál es la función principal de un registro en electrónica digital?</string>
+    <string name="p11r1">Almacenar temporalmente datos binarios.</string>
+    <string name="p11r2">Realizar operaciones aritméticas complejas.</string>
+    <string name="p11r3">Amplificar señales eléctricas.</string>
+    <string name="p11r4">Regular el voltaje en un circuito.</string>
+
+    <string name="preg12">¿Qué diferencia un desplazamiento lógico de un desplazamiento aritmético?</string>
+    <string name="p12r1">El lógico siempre inserta ceros, el aritmético conserva el signo.</string>
+    <string name="p12r2">El aritmético siempre inserta ceros, el lógico conserva el signo.</string>
+    <string name="p12r3">Solo el aritmético se usa en microprocesadores.</string>
+    <string name="p12r4">No hay diferencia, son términos intercambiables.</string>
+
+    <string name="preg13">En una memoria EEPROM, ¿qué función tiene el pin de Output Enable (OE)?</string>
+    <string name="p13r1">Activar la salida de datos desde la memoria.</string>
+    <string name="p13r2">Permitir la escritura de datos en la memoria.</string>
+    <string name="p13r3">Seleccionar la dirección de memoria a leer.</string>
+    <string name="p13r4">Proporcionar la alimentación eléctrica a la memoria.</string>
+
+    <string name="preg14">¿Qué tipo de memoria es la EEPROM?</string>
+    <string name="p14r1">No volátil, se puede borrar y reprogramar eléctricamente.</string>
+    <string name="p14r2">Volátil, pierde los datos al interrumpir la alimentación.</string>
+    <string name="p14r3">De acceso secuencial, solo se puede acceder en orden.</string>
+    <string name="p14r4">Solo de lectura, no se puede modificar.</string>
+
+    <string name="preg15">¿Qué es un flip-flop?</string>
+    <string name="p15r1">Un circuito biestable que almacena un bit de información.</string>
+    <string name="p15r2">Un tipo de resistencia variable.</string>
+    <string name="p15r3">Un componente para estabilizar el voltaje.</string>
+    <string name="p15r4">Un tipo de transistor.</string>
+
+    <string name="preg16">¿Cuál es la principal diferencia entre un contador síncrono y uno asíncrono?</string>
+    <string name="p16r1">En el síncrono, todos los flip-flops cambian de estado simultáneamente.</string>
+    <string name="p16r2">En el asíncrono, todos los flip-flops cambian de estado simultáneamente.</string>
+    <string name="p16r3">El síncrono es más lento que el asíncrono.</string>
+    <string name="p16r4">El asíncrono requiere menos componentes.</string>
+
+    <string name="preg17">¿Qué función realiza un multiplexor?</string>
+    <string name="p17r1">Selecciona una de varias entradas y la dirige a una única salida.</string>
+    <string name="p17r2">Divide una señal en múltiples salidas.</string>
+    <string name="p17r3">Amplifica una señal de entrada.</string>
+    <string name="p17r4">Convierte señales analógicas a digitales.</string>
+
+    <string name="preg18">¿Qué representa la integral definida de una función entre dos puntos?</string>
+    <string name="p18r1">El área bajo la curva de la función entre esos puntos.</string>
+    <string name="p18r2">La pendiente de la función en un punto específico.</string>
+    <string name="p18r3">La velocidad de cambio de la función.</string>
+    <string name="p18r4">El valor máximo de la función.</string>
+
+    <string name="preg19">¿Cuál es la integral de cos(x)?</string>
+    <string name="p19r1">sin(x) + C</string>
+    <string name="p19r2">-sin(x) + C</string>
+    <string name="p19r3">tan(x) + C</string>
+    <string name="p19r4">-cos(x) + C</string>
+
+    <string name="preg20">¿Qué es una asíntota de una función?</string>
+    <string name="p20r1">Una línea a la que la función se acerca indefinidamente sin tocarla.</string>
+    <string name="p20r2">El punto más alto de la función.</string>
+    <string name="p20r3">El punto donde la función cruza el eje x.</string>
+    <string name="p20r4">Una discontinuidad removible en la función.</string>
+
+
+
+</resources>
